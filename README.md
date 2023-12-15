@@ -1,4 +1,4 @@
-# newapp
+# Mini Shop
 
 A new Flutter project.
 
